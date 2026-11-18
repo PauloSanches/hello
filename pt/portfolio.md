@@ -63,7 +63,6 @@ Desenho de soluções empresariais, propostas técnicas e iniciativas conjuntas 
 #### Responsabilidades e resultados
 
 - Lidera as frentes técnicas de RFPs, decisões de arquitetura, dimensionamento de equipes, estimativas de esforço e apresentações executivas, contribuindo para €3,5 milhões em contratos conquistados. As equipes comerciais são responsáveis pelos preços finais e pelas negociações.
-- Desenhou uma proposta de conciliação de faturas baseada em Kubernetes para um grupo de varejo português, liderando o levantamento da arquitetura e a passagem para a equipe de entrega.
 - Atua como referência técnica da aliança Accenture Portugal–AWS, desenvolvendo iniciativas conjuntas de go-to-market, workshops com clientes e hackathons de IA agêntica e AIOps.
 
 2021–hoje Em andamento Portugal
