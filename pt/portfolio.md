@@ -22,7 +22,7 @@ Fonte: https://paulosanches.github.io/hello/pt/agent/
 
 Gerente de Tecnologia e Arquitetura de Soluções, com mais de 17 anos liderando equipes, resolvendo desafios tecnológicos complexos e estabilizando programas de missão crítica. Lidera uma área de DevOps com mais de 60 profissionais e orienta tecnicamente mais de 20 arquitetos de diferentes áreas.
 
-Responsável por uma transformação de €7 milhões no setor público europeu e contribuiu para a conquista de €3,5 milhões em contratos empresariais. Combina resolução prática de problemas, uma relação de confiança com clientes e adoção de IA pronta para produção para entregar resultados duradouros.
+Responsável por uma transformação multimilionária no setor público europeu e contribuiu para a conquista de €3,5 milhões em contratos empresariais. Combina resolução prática de problemas, uma relação de confiança com clientes e adoção de IA pronta para produção para entregar resultados duradouros.
 
 02 / EXPERIÊNCIA
 
@@ -42,7 +42,7 @@ Modernização de sete aplicações de pesca, controle marítimo e gestão de co
 
 #### Responsabilidades e resultados
 
-- Responsável por um programa de transformação de €7 milhões no setor público europeu e por uma equipe de 15 pessoas em Portugal e na Grécia, incluindo desempenho do contrato, finanças, relacionamento com o cliente e qualidade.
+- Responsável por uma transformação multimilionária no setor público europeu e por uma equipe de 15 pessoas em Portugal e na Grécia, incluindo desempenho do contrato, finanças, relacionamento com o cliente e qualidade.
 - Criou um Architecture Board e uma governança baseada em ADRs para orientar a evolução de sete aplicações legadas para serviços desacoplados, serverless e orientados a eventos.
 - Obteve aprovação executiva para mudanças de FinOps, backup e recuperação de desastres, reduzindo em 31% o gasto mensal com AWS.
 - Introduziu fluxos de desenvolvimento com agentes e validações humanas de qualidade, reduzindo em 78% o tempo de desenvolvimento de regras de negócio. Os agentes operacionais de AIOps estão sendo ampliados para as equipes do cliente.

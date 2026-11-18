@@ -22,7 +22,7 @@ Fuente: https://paulosanches.github.io/hello/es/agent/
 
 Gerente de Tecnología y Arquitectura de Soluciones, con más de 17 años liderando equipos, resolviendo desafíos tecnológicos complejos y estabilizando programas de misión crítica. Dirige un área de DevOps con más de 60 profesionales y ofrece liderazgo técnico transversal a más de 20 arquitectos de distintas áreas.
 
-Responsable de una transformación de 7 millones de euros en el sector público europeo; contribuyó a conseguir 3,5 millones de euros en contratos empresariales. Combina resolución práctica de problemas, asesoramiento de confianza al cliente y adopción de IA lista para producción para ofrecer resultados duraderos.
+Responsable de una transformación multimillonaria de euros en el sector público europeo; contribuyó a conseguir 3,5 millones de euros en contratos empresariales. Combina resolución práctica de problemas, asesoramiento de confianza al cliente y adopción de IA lista para producción para ofrecer resultados duraderos.
 
 02 / EXPERIENCIA
 
@@ -42,7 +42,7 @@ Modernización de siete aplicaciones de pesca, control marítimo y gestión de c
 
 #### Responsabilidades y logros
 
-- Responsable de un programa de transformación de 7 millones de euros en el sector público europeo y de liderar un equipo de 15 personas entre Portugal y Grecia, con responsabilidad sobre el cumplimiento del contrato, las finanzas, las relaciones con el cliente y la calidad.
+- Responsable de una transformación multimillonaria de euros en el sector público europeo y de liderar un equipo de 15 personas entre Portugal y Grecia, con responsabilidad sobre el cumplimiento del contrato, las finanzas, las relaciones con el cliente y la calidad.
 - Creó un Architecture Board y una gobernanza basada en ADR para orientar la evolución de siete aplicaciones heredadas hacia servicios desacoplados, serverless y orientados a eventos.
 - Obtuvo aprobación ejecutiva para cambios de FinOps, copias de seguridad y recuperación ante desastres, logrando una reducción del 31 % en el gasto mensual de AWS.
 - Introdujo flujos de desarrollo con agentes y puntos de control de calidad humanos, reduciendo en un 78 % el tiempo de desarrollo de reglas de negocio, además de agentes operativos de AIOps que ahora se están extendiendo a los equipos de clientes.

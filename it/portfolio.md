@@ -22,7 +22,7 @@ Fonte: https://paulosanches.github.io/hello/it/agent/
 
 Manager di Tecnologia e Architettura delle Soluzioni, con oltre 17 anni alla guida di team, nella risoluzione di sfide tecnologiche complesse e nella stabilizzazione di programmi mission-critical. Gestisce un’area DevOps con oltre 60 professionisti e offre leadership tecnica trasversale a più di 20 architetti.
 
-Responsabile di un programma di trasformazione da €7 milioni nel settore pubblico europeo, ha contribuito all’acquisizione di contratti enterprise per €3,5 milioni. Unisce risoluzione pragmatica dei problemi, consulenza di fiducia ai clienti e adozione dell’IA pronta per la produzione per ottenere risultati duraturi.
+Responsabile di un programma di trasformazione multimilionario nel settore pubblico europeo, ha contribuito all’acquisizione di contratti enterprise per €3,5 milioni. Unisce risoluzione pragmatica dei problemi, consulenza di fiducia ai clienti e adozione dell’IA pronta per la produzione per ottenere risultati duraturi.
 
 02 / ESPERIENZE
 
@@ -42,7 +42,7 @@ Modernizzazione di sette applicazioni per la pesca, il controllo marittimo e la 
 
 #### Responsabilità e risultati
 
-- Responsabile di un programma di trasformazione da €7 milioni nel settore pubblico europeo e di un team di 15 persone tra Portogallo e Grecia, con responsabilità su risultati contrattuali, finanze, rapporto con il cliente e qualità.
+- Responsabile di un programma di trasformazione multimilionario nel settore pubblico europeo e di un team di 15 persone tra Portogallo e Grecia, con responsabilità su risultati contrattuali, finanze, rapporto con il cliente e qualità.
 - Ha istituito un Architecture Board e una governance basata su ADR per guidare l’evoluzione di sette applicazioni legacy verso servizi disaccoppiati, serverless e orientati agli eventi.
 - Ha ottenuto l’approvazione dei vertici per interventi di FinOps, backup e disaster recovery, riducendo del 31% la spesa mensile su AWS.
 - Ha introdotto flussi di sviluppo agentici con controlli umani di qualità, riducendo del 78% il tempo di sviluppo delle regole di business. Gli agenti operativi di AIOps sono ora in espansione nei team del cliente.

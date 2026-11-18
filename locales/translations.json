@@ -49,10 +49,10 @@
     "it": "Manager di Tecnologia e Architettura delle Soluzioni, con oltre 17 anni alla guida di team, nella risoluzione di sfide tecnologiche complesse e nella stabilizzazione di programmi mission-critical. Gestisce un’area DevOps con oltre 60 professionisti e offre leadership tecnica trasversale a più di 20 architetti.",
     "es": "Gerente de Tecnología y Arquitectura de Soluciones, con más de 17 años liderando equipos, resolviendo desafíos tecnológicos complejos y estabilizando programas de misión crítica. Dirige un área de DevOps con más de 60 profesionales y ofrece liderazgo técnico transversal a más de 20 arquitectos de distintas áreas."
   },
-  "Accountable for a €7M European public-sector transformation and contributed to €3.5M in won enterprise contracts. Combines pragmatic problem solving, trusted client advisory and production-grade AI adoption to deliver lasting results.": {
-    "pt": "Responsável por uma transformação de €7 milhões no setor público europeu e contribuiu para a conquista de €3,5 milhões em contratos empresariais. Combina resolução prática de problemas, uma relação de confiança com clientes e adoção de IA pronta para produção para entregar resultados duradouros.",
-    "it": "Responsabile di un programma di trasformazione da €7 milioni nel settore pubblico europeo, ha contribuito all’acquisizione di contratti enterprise per €3,5 milioni. Unisce risoluzione pragmatica dei problemi, consulenza di fiducia ai clienti e adozione dell’IA pronta per la produzione per ottenere risultati duraturi.",
-    "es": "Responsable de una transformación de 7 millones de euros en el sector público europeo; contribuyó a conseguir 3,5 millones de euros en contratos empresariales. Combina resolución práctica de problemas, asesoramiento de confianza al cliente y adopción de IA lista para producción para ofrecer resultados duraderos."
+  "Accountable for a multimillion-euro European public-sector transformation and contributed to €3.5M in won enterprise contracts. Combines pragmatic problem solving, trusted client advisory and production-grade AI adoption to deliver lasting results.": {
+    "pt": "Responsável por uma transformação multimilionária no setor público europeu e contribuiu para a conquista de €3,5 milhões em contratos empresariais. Combina resolução prática de problemas, uma relação de confiança com clientes e adoção de IA pronta para produção para entregar resultados duradouros.",
+    "it": "Responsabile di un programma di trasformazione multimilionario nel settore pubblico europeo, ha contribuito all’acquisizione di contratti enterprise per €3,5 milioni. Unisce risoluzione pragmatica dei problemi, consulenza di fiducia ai clienti e adozione dell’IA pronta per la produzione per ottenere risultati duraturi.",
+    "es": "Responsable de una transformación multimillonaria de euros en el sector público europeo; contribuyó a conseguir 3,5 millones de euros en contratos empresariales. Combina resolución práctica de problemas, asesoramiento de confianza al cliente y adopción de IA lista para producción para ofrecer resultados duraderos."
   },
   "Explore the portfolio": {
     "pt": "Explore o portfólio",
@@ -149,7 +149,7 @@
     "it": "IA agentica e AIOps",
     "es": "IA agéntica y AIOps"
   },
-  "Service ownership": {
+  "Service Delivery Manager": {
     "pt": "Gestão do serviço",
     "it": "Responsabilità del servizio",
     "es": "Responsabilidad del servicio"
@@ -169,10 +169,10 @@
     "it": "Responsabilità e risultati",
     "es": "Responsabilidades y logros"
   },
-  "Own a €7M European public-sector transformation programme and lead a 15-person team across Portugal and Greece, with responsibility for contract performance, finances, client relationships and quality.": {
-    "pt": "Responsável por um programa de transformação de €7 milhões no setor público europeu e por uma equipe de 15 pessoas em Portugal e na Grécia, incluindo desempenho do contrato, finanças, relacionamento com o cliente e qualidade.",
-    "it": "Responsabile di un programma di trasformazione da €7 milioni nel settore pubblico europeo e di un team di 15 persone tra Portogallo e Grecia, con responsabilità su risultati contrattuali, finanze, rapporto con il cliente e qualità.",
-    "es": "Responsable de un programa de transformación de 7 millones de euros en el sector público europeo y de liderar un equipo de 15 personas entre Portugal y Grecia, con responsabilidad sobre el cumplimiento del contrato, las finanzas, las relaciones con el cliente y la calidad."
+  "Own a multimillion-euro European public-sector transformation programme and lead a 15-person team across Portugal and Greece, with responsibility for contract performance, finances, client relationships and quality.": {
+    "pt": "Responsável por uma transformação multimilionária no setor público europeu e por uma equipe de 15 pessoas em Portugal e na Grécia, incluindo desempenho do contrato, finanças, relacionamento com o cliente e qualidade.",
+    "it": "Responsabile di un programma di trasformazione multimilionario nel settore pubblico europeo e di un team di 15 persone tra Portogallo e Grecia, con responsabilità su risultati contrattuali, finanze, rapporto con il cliente e qualità.",
+    "es": "Responsable de una transformación multimillonaria de euros en el sector público europeo y de liderar un equipo de 15 personas entre Portugal y Grecia, con responsabilidad sobre el cumplimiento del contrato, las finanzas, las relaciones con el cliente y la calidad."
   },
   "Established an Architecture Board and ADR-based governance to guide seven legacy applications towards decoupled, serverless and event-driven services.": {
     "pt": "Criou um Architecture Board e uma governança baseada em ADRs para orientar a evolução de sete aplicações legadas para serviços desacoplados, serverless e orientados a eventos.",
@@ -243,11 +243,6 @@
     "pt": "Lidera as frentes técnicas de RFPs, decisões de arquitetura, dimensionamento de equipes, estimativas de esforço e apresentações executivas, contribuindo para €3,5 milhões em contratos conquistados. As equipes comerciais são responsáveis pelos preços finais e pelas negociações.",
     "it": "Guida le attività tecniche delle RFP, le valutazioni architetturali, il dimensionamento dei team, le stime di effort e le presentazioni ai vertici, contribuendo all’acquisizione di contratti per €3,5 milioni. Prezzi finali e negoziazioni restano di competenza dei team commerciali.",
     "es": "Lidero los frentes técnicos de las RFP, el análisis de alternativas de arquitectura, la planificación de equipos y las estimaciones de esfuerzo, así como las presentaciones de soluciones a ejecutivos, contribuyendo a conseguir contratos por 3,5 millones de euros. Los equipos comerciales son responsables de los precios finales y las negociaciones."
-  },
-  "Architected a Kubernetes-based invoice-matching proposal for a Portuguese retail group, leading architecture discovery and the handover to delivery.": {
-    "pt": "Desenhou uma proposta de conciliação de faturas baseada em Kubernetes para um grupo de varejo português, liderando o levantamento da arquitetura e a passagem para a equipe de entrega.",
-    "it": "Ha progettato una proposta di riconciliazione delle fatture basata su Kubernetes per un gruppo retail portoghese, guidando l’analisi architetturale e il passaggio al team di delivery.",
-    "es": "Diseñé una propuesta de conciliación de facturas basada en Kubernetes para un grupo minorista portugués, liderando el análisis de la arquitectura y el traspaso al equipo de entrega."
   },
   "Serve as a technical point of contact for the Accenture Portugal–AWS alliance, shaping joint go-to-market initiatives, customer workshops and Agentic AI/AIOps hackathons.": {
     "pt": "Atua como referência técnica da aliança Accenture Portugal–AWS, desenvolvendo iniciativas conjuntas de go-to-market, workshops com clientes e hackathons de IA agêntica e AIOps.",
