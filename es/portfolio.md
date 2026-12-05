@@ -304,6 +304,118 @@ Representando a Ogilvy en FlashCamp 2010, el mayor evento de la comunidad Adobe 
 
 ## Certificaciones.
 
+### AWS Partner: Forward Deployed Engineer (FDE) - Validated
+
+Amazon Web Services (AWS)
+
+Validación práctica de competencias de forward deployed engineering para IA agéntica mediante laboratorios y evaluaciones.
+
+Emitida dic 2026
+
+Vencimiento: dic 2027
+
+[Verificar credencial](https://www.credly.com/badges/023d6cd9-4cc7-4d3a-9059-275ade2d58d6/linked_in_profile)
+
+### AWS Data Streaming Demonstrated
+
+Amazon Web Services (AWS)
+
+Validación práctica de competencias de streaming de datos en AWS, con diagnóstico y resolución de problemas en laboratorio.
+
+Emitida dic 2026
+
+Vencimiento: dic 2027
+
+[Verificar credencial](https://www.credly.com/badges/adfe2790-d457-4501-95e2-046a2fe8fd29/linked_in_profile)
+
+### Claude Certified Associate - Foundations
+
+Anthropic
+
+Fundamentos para usar Claude en el trabajo: prompts, evaluación de respuestas, integración en flujos de trabajo y uso responsable.
+
+Emitida nov 2026
+
+Vencimiento: nov 2027
+
+### AWS Securing Agent Identities Demonstrated
+
+Amazon Web Services (AWS)
+
+Competencias prácticas para proteger las identidades que usan los agentes de IA en AWS.
+
+Emitida nov 2026
+
+Vencimiento: nov 2027
+
+### AWS Databases for Agentic AI Demonstrated
+
+Amazon Web Services (AWS)
+
+Validación práctica de competencias en bases de datos para cargas de trabajo de IA agéntica en AWS.
+
+Emitida nov 2026
+
+Vencimiento: nov 2027
+
+### AWS Data Lakehouse Demonstrated
+
+Amazon Web Services (AWS)
+
+Validación práctica de competencias en data lakehouse en AWS.
+
+Emitida nov 2026
+
+Vencimiento: nov 2027
+
+### AWS Partner: Agentic AI Technical Learning Plan Assessment - Training Badge
+
+Amazon Web Services (AWS)
+
+Insignia de formación por completar la evaluación del itinerario técnico de IA agéntica para partners de AWS.
+
+Emitida nov 2026
+
+### Building with the Claude API
+
+Anthropic
+
+Formación sobre el desarrollo de aplicaciones con la API de Claude.
+
+Emitida nov 2026
+
+### TQ Physical AI
+
+Udacity
+
+Formación sobre IA física y su aplicación a sistemas que operan en el mundo físico.
+
+Emitida nov 2026
+
+### Building Agents with Google ADK and Vertex AI
+
+Udacity
+
+Formación sobre el desarrollo de agentes de IA con Agent Development Kit y Vertex AI de Google.
+
+Emitida oct 2026
+
+### Agent Evaluation and Observability with Claude
+
+Udacity
+
+Formación sobre la evaluación y la observabilidad del comportamiento de agentes de IA con Claude.
+
+Emitida oct 2026
+
+### Bounded Autonomy and Guardrails with Claude and Claude Code
+
+Udacity
+
+Formación sobre límites y salvaguardas para la autonomía de agentes con Claude y Claude Code.
+
+Emitida oct 2026
+
 ### Global Leader | Certified by Deel
 
 Deel

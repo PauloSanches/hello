@@ -649,10 +649,75 @@
     "it": "carosello",
     "es": "carrusel"
   },
-  "Swipe or scroll to explore all 25 credentials.": {
-    "pt": "Deslize ou role para explorar as 25 credenciais.",
-    "it": "Scorri per esplorare tutte le 25 credenziali.",
-    "es": "Desliza o desplázate para explorar las 25 credenciales."
+  "Swipe or scroll to explore all 37 credentials.": {
+    "pt": "Deslize ou role para explorar as 37 credenciais.",
+    "it": "Scorri per esplorare tutte le 37 credenziali.",
+    "es": "Desliza o desplázate para explorar las 37 credenciales."
+  },
+  "Practical validation of forward deployed engineering skills for agentic AI through hands-on labs and assessments.": {
+    "pt": "Validação prática de competências de forward deployed engineering para IA agêntica, com laboratórios e avaliações.",
+    "it": "Convalida pratica delle competenze di forward deployed engineering per l’IA agentica, con laboratori e valutazioni.",
+    "es": "Validación práctica de competencias de forward deployed engineering para IA agéntica mediante laboratorios y evaluaciones."
+  },
+  "Hands-on validation of data streaming skills on AWS, including diagnosing and fixing issues in a live lab environment.": {
+    "pt": "Validação prática de competências em streaming de dados na AWS, com diagnóstico e resolução de problemas em laboratório.",
+    "it": "Convalida pratica delle competenze di streaming dei dati su AWS, con diagnosi e risoluzione di problemi in laboratorio.",
+    "es": "Validación práctica de competencias de streaming de datos en AWS, con diagnóstico y resolución de problemas en laboratorio."
+  },
+  "Foundations for applying Claude at work: prompting, evaluating outputs, integrating Claude into workflows and using it responsibly.": {
+    "pt": "Fundamentos para usar o Claude no trabalho: prompts, avaliação de respostas, integração em fluxos de trabalho e uso responsável.",
+    "it": "Fondamenti per usare Claude al lavoro: prompt, valutazione delle risposte, integrazione nei flussi di lavoro e uso responsabile.",
+    "es": "Fundamentos para usar Claude en el trabajo: prompts, evaluación de respuestas, integración en flujos de trabajo y uso responsable."
+  },
+  "Practical skills for securing the identities used by AI agents on AWS.": {
+    "pt": "Competências práticas para proteger as identidades usadas por agentes de IA na AWS.",
+    "it": "Competenze pratiche per proteggere le identità usate dagli agenti IA su AWS.",
+    "es": "Competencias prácticas para proteger las identidades que usan los agentes de IA en AWS."
+  },
+  "Practical validation of database skills for agentic AI workloads on AWS.": {
+    "pt": "Validação prática de competências em bancos de dados para cargas de trabalho de IA agêntica na AWS.",
+    "it": "Convalida pratica delle competenze sui database per carichi di lavoro di IA agentica su AWS.",
+    "es": "Validación práctica de competencias en bases de datos para cargas de trabajo de IA agéntica en AWS."
+  },
+  "Hands-on validation of data lakehouse skills on AWS.": {
+    "pt": "Validação prática de competências em data lakehouse na AWS.",
+    "it": "Convalida pratica delle competenze di data lakehouse su AWS.",
+    "es": "Validación práctica de competencias en data lakehouse en AWS."
+  },
+  "Training badge for completing the AWS Partner technical learning plan assessment in agentic AI.": {
+    "pt": "Badge de treinamento pela conclusão da avaliação da trilha técnica de IA agêntica para AWS Partners.",
+    "it": "Badge formativo per il completamento della valutazione del percorso tecnico di IA agentica per i partner AWS.",
+    "es": "Insignia de formación por completar la evaluación del itinerario técnico de IA agéntica para partners de AWS."
+  },
+  "Training on building applications with the Claude API.": {
+    "pt": "Treinamento sobre como desenvolver aplicações com a API do Claude.",
+    "it": "Formazione sullo sviluppo di applicazioni con l’API di Claude.",
+    "es": "Formación sobre el desarrollo de aplicaciones con la API de Claude."
+  },
+  "Training focused on physical AI and how it relates to systems that operate in the physical world.": {
+    "pt": "Treinamento sobre IA física e sua aplicação a sistemas que operam no mundo físico.",
+    "it": "Formazione sull’IA fisica e sulla sua applicazione a sistemi che operano nel mondo fisico.",
+    "es": "Formación sobre IA física y su aplicación a sistemas que operan en el mundo físico."
+  },
+  "Training on building AI agents with Google’s Agent Development Kit and Vertex AI.": {
+    "pt": "Treinamento sobre como desenvolver agentes de IA com o Agent Development Kit do Google e o Vertex AI.",
+    "it": "Formazione sullo sviluppo di agenti IA con Agent Development Kit e Vertex AI di Google.",
+    "es": "Formación sobre el desarrollo de agentes de IA con Agent Development Kit y Vertex AI de Google."
+  },
+  "Training in evaluating AI agent behaviour and making it observable with Claude.": {
+    "pt": "Treinamento em avaliação e observabilidade do comportamento de agentes de IA com o Claude.",
+    "it": "Formazione sulla valutazione e l’osservabilità del comportamento degli agenti IA con Claude.",
+    "es": "Formación sobre la evaluación y la observabilidad del comportamiento de agentes de IA con Claude."
+  },
+  "Training on setting limits and safeguards for agent autonomy with Claude and Claude Code.": {
+    "pt": "Treinamento sobre limites e mecanismos de proteção para a autonomia de agentes com o Claude e o Claude Code.",
+    "it": "Formazione su limiti e misure di protezione per l’autonomia degli agenti con Claude e Claude Code.",
+    "es": "Formación sobre límites y salvaguardas para la autonomía de agentes con Claude y Claude Code."
+  },
+  "Verify credential": {
+    "pt": "Verificar credencial",
+    "it": "Verifica la credenziale",
+    "es": "Verificar credencial"
   },
   "Certifications, ordered by relevance and technical depth": {
     "pt": "Certificações, ordenadas por relevância e profundidade técnica",
