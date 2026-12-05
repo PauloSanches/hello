@@ -710,9 +710,9 @@ In arrivo
 
 ## Wow, sei arrivato *fino a qui!*
 
-Spero ti sia piaciuto quello che hai visto. Prendiamoci un caffè virtuale — mi farebbe piacere raccontarti di più.
+Spero che ti sia piaciuto quello che hai visto. Mi farà piacere raccontarti di più.
 
-[Prendiamoci un caffè virtuale](https://www.linkedin.com/in/paulosanches)
+[Mandami un messaggio su LinkedIn.](https://www.linkedin.com/in/paulosanches)
 
 Braga, Portogallo
 

@@ -710,9 +710,9 @@ Coming soon
 
 ## Wow, you made it *this far!*
 
-I hope you enjoyed what you saw. Let’s have a virtual coffee — I’d love to tell you more.
+I hope you enjoyed what you saw. I’d love to tell you more.
 
-[Let’s have a virtual coffee](https://www.linkedin.com/in/paulosanches)
+[Send me a message on LinkedIn.](https://www.linkedin.com/in/paulosanches)
 
 Braga, Portugal
 

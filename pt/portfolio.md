@@ -710,9 +710,9 @@ Em breve
 
 ## Uau, você chegou *até aqui!*
 
-Espero que tenha gostado do que viu. Vamos tomar um café virtual — vou adorar contar um pouco mais.
+Espero que tenha gostado do que viu. Vou adorar contar um pouco mais.
 
-[Vamos tomar um café virtual](https://www.linkedin.com/in/paulosanches)
+[Mande uma mensagem no LinkedIn.](https://www.linkedin.com/in/paulosanches)
 
 Braga, Portugal
 

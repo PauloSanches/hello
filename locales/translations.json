@@ -894,15 +894,25 @@
     "it": "fino a qui!",
     "es": "hasta aquí!"
   },
-  "I hope you enjoyed what you saw. Let’s have a virtual coffee — I’d love to tell you more.": {
-    "pt": "Espero que tenha gostado do que viu. Vamos tomar um café virtual — vou adorar contar um pouco mais.",
-    "it": "Spero ti sia piaciuto quello che hai visto. Prendiamoci un caffè virtuale — mi farebbe piacere raccontarti di più.",
-    "es": "Espero que te haya gustado lo que has visto. Tomemos un café virtual: me encantará contarte un poco más."
+  "I hope you enjoyed what you saw. I’d love to tell you more.": {
+    "pt": "Espero que tenha gostado do que viu. Vou adorar contar um pouco mais.",
+    "it": "Spero che ti sia piaciuto quello che hai visto. Mi farà piacere raccontarti di più.",
+    "es": "Espero que te haya gustado lo que has visto. Me encantará contarte más."
   },
   "Let’s have a virtual coffee": {
     "pt": "Vamos tomar um café virtual",
     "it": "Prendiamoci un caffè virtuale",
     "es": "Tomemos un café virtual"
+  },
+  "I hope you enjoyed what you saw. Let’s have a virtual coffee — I’d love to tell you more.": {
+    "pt": "Espero que tenha gostado do que viu. Vamos tomar um café virtual — vou adorar contar um pouco mais.",
+    "it": "Spero ti sia piaciuto quello che hai visto. Prendiamoci un caffè virtuale — mi farebbe piacere raccontarti di più.",
+    "es": "Espero que te haya gustado lo que has visto. Tomemos un café virtual: me encantará contarte un poco más."
+  },
+  "Send me a message on LinkedIn.": {
+    "pt": "Mande uma mensagem no LinkedIn.",
+    "it": "Mandami un messaggio su LinkedIn.",
+    "es": "Envíame un mensaje en LinkedIn."
   },
   "Back to top": {
     "pt": "Voltar ao início",

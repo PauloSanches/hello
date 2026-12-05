@@ -710,9 +710,9 @@ Próximamente
 
 ## ¡Vaya, has llegado *hasta aquí!*
 
-Espero que te haya gustado lo que has visto. Tomemos un café virtual: me encantará contarte un poco más.
+Espero que te haya gustado lo que has visto. Me encantará contarte más.
 
-[Tomemos un café virtual](https://www.linkedin.com/in/paulosanches)
+[Envíame un mensaje en LinkedIn.](https://www.linkedin.com/in/paulosanches)
 
 Braga, Portugal
 
