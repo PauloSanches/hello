@@ -316,7 +316,7 @@ Emitida em dez 2026
 
 Validade: dez 2027
 
-[Verificar credencial](https://www.credly.com/badges/023d6cd9-4cc7-4d3a-9059-275ade2d58d6/linked_in_profile)
+[Verificar credencial](https://www.credly.com/badges/023d6cd9-4cc7-4d3a-9059-275ade2d58d6)
 
 ### AWS Data Streaming Demonstrated
 
@@ -328,7 +328,7 @@ Emitida em dez 2026
 
 Validade: dez 2027
 
-[Verificar credencial](https://www.credly.com/badges/adfe2790-d457-4501-95e2-046a2fe8fd29/linked_in_profile)
+[Verificar credencial](https://www.credly.com/badges/adfe2790-d457-4501-95e2-046a2fe8fd29)
 
 ### Claude Certified Associate - Foundations
 
@@ -340,6 +340,8 @@ Emitida em nov 2026
 
 Validade: nov 2027
 
+[Verificar credencial](https://www.credly.com/badges/713bd7d5-b141-4bdd-9077-79bb0b87bbb4)
+
 ### AWS Securing Agent Identities Demonstrated
 
 Amazon Web Services (AWS)
@@ -349,6 +351,8 @@ Competências práticas para proteger as identidades usadas por agentes de IA na
 Emitida em nov 2026
 
 Validade: nov 2027
+
+[Verificar credencial](https://www.credly.com/badges/c9f742a5-a8c3-45f0-a8a7-6619f58d0df0)
 
 ### AWS Databases for Agentic AI Demonstrated
 
@@ -360,6 +364,8 @@ Emitida em nov 2026
 
 Validade: nov 2027
 
+[Verificar credencial](https://www.credly.com/badges/f98fbb5a-9c41-4885-93ce-1c82ffc798c7)
+
 ### AWS Data Lakehouse Demonstrated
 
 Amazon Web Services (AWS)
@@ -370,6 +376,8 @@ Emitida em nov 2026
 
 Validade: nov 2027
 
+[Verificar credencial](https://www.credly.com/badges/b36edab4-2b76-4297-9afb-6968da01c536)
+
 ### AWS Partner: Agentic AI Technical Learning Plan Assessment - Training Badge
 
 Amazon Web Services (AWS)
@@ -377,6 +385,8 @@ Amazon Web Services (AWS)
 Badge de treinamento pela conclusão da avaliação da trilha técnica de IA agêntica para AWS Partners.
 
 Emitida em nov 2026
+
+[Verificar credencial](https://www.credly.com/badges/38cd03ac-3acc-4c20-a294-64e06fd7ca97)
 
 ### Building with the Claude API
 
@@ -434,6 +444,8 @@ Reconhecimento avançado em arquitetura, abrangendo liderança técnica em proje
 
 Emitida em jul 2025
 
+[Verificar credencial](https://www.credly.com/badges/6fb99a33-0b3b-4493-b940-ec06522e2c8b)
+
 ### AWS Certified Solutions Architect – Associate
 
 Amazon Web Services (AWS)
@@ -444,6 +456,8 @@ Emitida em out 2023
 
 Validade: out 2026
 
+[Verificar credencial](https://www.credly.com/badges/8df4832e-08ee-4fe4-a3a4-9cbacb350a7c)
+
 ### Cloud Solution Architect Certified
 
 Accenture
@@ -452,6 +466,8 @@ Planejamento de soluções em nuvem que integra arquitetura, casos de negócio, 
 
 Emitida em set 2026
 
+[Verificar credencial](https://www.credly.com/badges/ff13071e-ec2b-40ec-94fc-e443d8b16f2e)
+
 ### Certified Delivery Professional
 
 Accenture
@@ -459,6 +475,8 @@ Accenture
 Certificação em gestão da entrega, abrangendo governança, contratos, gestão financeira e qualidade, com foco nas expectativas dos clientes e no valor para o negócio.
 
 Emitida em jul 2024
+
+[Verificar credencial](https://www.credly.com/badges/c5b906ea-9192-411e-aac4-fffe63b6d93f)
 
 ### AWS Certified Developer – Associate
 
@@ -469,6 +487,8 @@ Desenvolvimento, testes e implantação de aplicações AWS, com fluxos de entre
 Emitida em mai 2024
 
 Validade: mai 2027
+
+[Verificar credencial](https://www.credly.com/badges/ddd236ad-f3b6-4e65-a8b9-b894afc09fa3)
 
 ### Technology Architect
 
@@ -486,6 +506,8 @@ Aprendizado prático em IA agêntica, combinando conceitos fundamentais e worksh
 
 Emitida em dez 2025
 
+[Verificar credencial](https://www.credly.com/badges/91dea27c-38a3-4218-a027-9d4f4ffc2fb8)
+
 ### AWS Certified AI Practitioner
 
 Amazon Web Services (AWS)
@@ -496,6 +518,8 @@ Emitida em nov 2025
 
 Validade: nov 2028
 
+[Verificar credencial](https://www.credly.com/badges/cddb8d9d-c251-42bb-b421-29dc73937f2a)
+
 ### Well-Architected Proficient
 
 Amazon Web Services (AWS)
@@ -503,6 +527,8 @@ Amazon Web Services (AWS)
 Revisão de arquiteturas em nuvem com o AWS Well-Architected Framework e sua ferramenta para identificar riscos e orientar melhorias.
 
 Emitida em fev 2026
+
+[Verificar credencial](https://www.credly.com/badges/b69a8b5b-5d1b-491a-b614-d01e76d12fea)
 
 ### SAFe Agilist Certification
 
@@ -532,7 +558,9 @@ Fundamentos de nuvem e valor de negócio do Google Cloud, incluindo transformaç
 
 Emitida em mai 2023
 
-Validade: mai 2026
+Validade: set 2026
+
+[Verificar credencial](https://www.credly.com/badges/483477bb-1ad3-4e6b-b081-dd5aad0fa9bf)
 
 ### AWS Certified Cloud Practitioner
 
@@ -542,7 +570,9 @@ Fundamentos de computação em nuvem, principais serviços AWS e vocabulário co
 
 Emitida em ago 2023
 
-Validade: ago 2026
+Validade: nov 2029
+
+[Verificar credencial](https://www.credly.com/badges/f860139b-dfb6-4226-8412-ee4695a2825b)
 
 ### Accenture Cloud Native College – Node.js Associate Developer
 
@@ -616,6 +646,8 @@ Reconhecimento por promover práticas de trabalho seguras, apoiar a conscientiza
 
 Emitida em ago 2025
 
+[Verificar credencial](https://www.credly.com/badges/ade4fe7b-9456-4fae-9466-c28786e3a79c)
+
 ### FY24 IS Elite Advocate
 
 Accenture
@@ -623,6 +655,8 @@ Accenture
 Reconhecimento pelo conhecimento de segurança da informação, por liderar pelo exemplo e ajudar colegas a adotar práticas seguras.
 
 Emitida em jun 2024
+
+[Verificar credencial](https://www.credly.com/badges/62fb46a3-d139-4ac2-902e-aef43e12ed1b)
 
 ### Accenture Information Security Elite Advocate
 
