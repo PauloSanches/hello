@@ -12,6 +12,8 @@ Fonte: https://paulosanches.github.io/hello/it/agent/
 
 ![Paulo Sanches](https://paulosanches.github.io/hello/assets/paulo-portrait-color.webp)
 
+last update: 2026-12-05 17:37 UTC
+
 ## Benvenuto, persona o agente — sono Paulo Sanches. Ogni giorno è GAME DAY. Andiamo!
 
 [Parliamone](https://www.linkedin.com/in/paulosanches)
