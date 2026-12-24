@@ -8,12 +8,13 @@ The containers need no GitHub token, Hostinger API key, SSH key or OpenAI API ke
 ## First deployment
 
 1. Check that the VPS has Docker Compose and that ports 80 and 443 are
-   available. This project runs its own Caddy proxy. It needs no Docker
-   socket or external proxy network. Do not reinstall the VPS or start
-   another web server on the same ports.
+   available. Caddy is the only service that publishes these ports. Deploy
+   the separate `farra-natal` project first to create its internal Docker
+   network `natal-ingress`. Only Caddy joins it from this project. Keep the
+   VPS and existing volumes when updating either project.
 2. Point both apex records (`A` and `AAAA`, name `@`) at the VPS IPv4 and
-   IPv6 addresses. The `www` CNAME targets the apex. Leave mail and other
-   DNS entries untouched.
+   IPv6 addresses. The `www` and `natal` CNAME records target the apex.
+   Leave mail and other DNS entries untouched.
 3. In **VPS → Docker Manager → Compose → Compose from URL**, name the
    project `paulo-hello` and paste the raw URL of this branch's
    [Compose file](./compose.yaml). Use a tested commit SHA for repeatable
@@ -23,6 +24,15 @@ The containers need no GitHub token, Hostinger API key, SSH key or OpenAI API ke
    `certificates` volume across deployments. Test <https://paulosanches.io/>
    and <https://paulosanches.io/pt/>. HTTP should redirect to HTTPS and
    `www` should redirect to the apex, preserving the path and query.
+
+## Farra de Natal
+
+Caddy serves <https://natal.paulosanches.io/> through the network alias
+`farra-natal-v4:8080`. The game runs separately from the portfolio. Its
+release and SQLite data live in persistent volumes in `farra-natal`. Keep
+both volumes during redeployment. The game has its own update process.
+Verify the route with `curl -fsS https://natal.paulosanches.io/healthz`.
+The v4 response is `farra-v4`.
 
 ## Updates with Codex
 

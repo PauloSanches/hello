@@ -26,6 +26,7 @@ jobs:
           # Never request real certificates in a test environment.
           sed -i '/^            admin off$/a\            local_certs' "$COMPOSE_FILE"
           grep -q '^            local_certs$' "$COMPOSE_FILE"
+          docker network create --internal natal-ingress
           docker compose config --quiet
           docker compose up -d --wait --wait-timeout 180
           ip=$(docker inspect --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' "$(docker compose ps -q site)")
@@ -64,9 +65,16 @@ jobs:
         if: github.event_name == 'push' && github.ref == 'refs/heads/codex/hostinger-vps'
         run: |
           python3 deploy/check.py https://paulosanches.io "$RUNNER_TEMP/expected-main"
+      - name: Verify the Christmas game route over public HTTPS
+        if: github.event_name == 'push' && github.ref == 'refs/heads/codex/hostinger-vps'
+        run: |
+          test "$(curl -fsS --max-time 20 https://natal.paulosanches.io/healthz)" = 'farra-v4'
+          curl -fsS --max-time 20 https://natal.paulosanches.io/ | grep -Fq '<title>Farra de Natal</title>'
       - name: Inspect failures
         if: failure()
         run: docker compose logs --tail=80
       - name: Clean up
         if: always()
-        run: docker compose down -v
+        run: |
+          docker compose down -v
+          docker network rm natal-ingress
