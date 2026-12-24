@@ -82,6 +82,12 @@ services:
     labels:
       traefik.enable: "true"
       traefik.docker.network: traefik-proxy
+      traefik.http.routers.paulo-hello-http.rule: "Host(`paulosanches.io`)"
+      traefik.http.routers.paulo-hello-http.entrypoints: web
+      traefik.http.routers.paulo-hello-http.service: paulo-hello
+      traefik.http.routers.paulo-hello-http.middlewares: paulo-hello-https
+      traefik.http.middlewares.paulo-hello-https.redirectscheme.scheme: https
+      traefik.http.middlewares.paulo-hello-https.redirectscheme.permanent: "true"
       traefik.http.routers.paulo-hello.rule: "Host(`paulosanches.io`)"
       traefik.http.routers.paulo-hello.entrypoints: websecure
       traefik.http.routers.paulo-hello.tls.certresolver: letsencrypt

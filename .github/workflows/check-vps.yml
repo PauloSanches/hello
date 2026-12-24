@@ -14,11 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      SITE_REF: ${{ github.sha }}
+      SITE_REF: ${{ github.event.pull_request.head.sha || github.sha }}
       COMPOSE_FILE: deploy/compose.yaml
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
+          ref: ${{ env.SITE_REF }}
           persist-credentials: false
       - name: Test Docker Compose on the runner only
         run: |
@@ -32,6 +33,30 @@ jobs:
           python3 scripts/build-locales.py
           python3 -m unittest discover -s tests -v
           python3 scripts/agent_content.py --check
+      - name: Report public HTTPS readiness separately from the container test
+        if: github.event_name != 'pull_request'
+        run: |
+          python3 - <<'PY'
+          import socket
+          import ssl
+          import http.client
+          host = "paulosanches.io"
+          try:
+              socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+              conn = http.client.HTTPSConnection(host, timeout=10)
+              conn.request("GET", "/")
+              response = conn.getresponse()
+              marker = b'<link rel="canonical" href="https://paulosanches.io/">'
+              ready = response.status == 200 and marker in response.read(200000)
+              status = "Portfolio available on HTTPS" if ready else f"Portfolio not detected (HTTP {response.status})"
+          except socket.gaierror:
+              status = "No DNS address resolved"
+          except ssl.SSLError:
+              status = "TLS verification incomplete"
+          except (OSError, http.client.HTTPException):
+              status = "HTTPS server unavailable"
+          print(f"::notice title=Public portfolio (independent of CI)::{status}")
+          PY
       - name: Inspect failures
         if: failure()
         run: docker compose logs --tail=80
