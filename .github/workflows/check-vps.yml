@@ -28,6 +28,23 @@ jobs:
           docker compose up -d --wait --wait-timeout 180
           ip=$(docker inspect --format '{{(index .NetworkSettings.Networks "traefik-proxy").IPAddress}}' "$(docker compose ps -q site)")
           python3 deploy/check.py "http://$ip:8080"
+      - name: Switch from a pinned test revision to the live main branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/codex/hostinger-vps'
+        run: |
+          git clone --quiet --single-branch --depth 1 --branch main https://github.com/PauloSanches/hello.git "$RUNNER_TEMP/expected-main"
+          expected=$(git -C "$RUNNER_TEMP/expected-main" rev-parse HEAD)
+          # Exercise the exact default a fresh Docker Manager import will use.
+          unset SITE_REF
+          docker compose up -d sync
+          for attempt in {1..45}; do
+            current=$(docker compose exec -T site readlink /git/current || true)
+            if [ "$(basename "$current")" = "$expected" ]; then break; fi
+            sleep 2
+          done
+          test "$(basename "$current")" = "$expected"
+          echo "Serving main at $expected"
+          ip=$(docker inspect --format '{{(index .NetworkSettings.Networks "traefik-proxy").IPAddress}}' "$(docker compose ps -q site)")
+          python3 deploy/check.py "http://$ip:8080" "$RUNNER_TEMP/expected-main"
       - name: Check generated translations and Agent views
         run: |
           python3 scripts/build-locales.py
@@ -42,7 +59,9 @@ jobs:
           import http.client
           host = "paulosanches.io"
           try:
-              socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+              results = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+              families = {r[0] for r in results}
+              print("Public DNS records observed", "A" if socket.AF_INET in families else "", "AAAA" if socket.AF_INET6 in families else "")
               conn = http.client.HTTPSConnection(host, timeout=10)
               conn.request("GET", "/")
               response = conn.getresponse()
@@ -53,6 +72,8 @@ jobs:
               status = "No DNS address resolved"
           except ssl.SSLError:
               status = "TLS verification incomplete"
+          except TimeoutError:
+              status = "HTTPS connection timed out"
           except (OSError, http.client.HTTPException):
               status = "HTTPS server unavailable"
           print(f"::notice title=Public portfolio (independent of CI)::{status}")
