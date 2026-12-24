@@ -1,0 +1,40 @@
+name: Check VPS portfolio
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, codex/hostinger-vps]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      SITE_REF: ${{ github.sha }}
+      COMPOSE_FILE: deploy/compose.yaml
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Test Docker Compose on the runner only
+        run: |
+          docker network create traefik-proxy
+          docker compose config --quiet
+          docker compose up -d --wait --wait-timeout 180
+          ip=$(docker inspect --format '{{(index .NetworkSettings.Networks "traefik-proxy").IPAddress}}' "$(docker compose ps -q site)")
+          python3 deploy/check.py "http://$ip:8080"
+      - name: Check generated translations and Agent views
+        run: |
+          python3 scripts/build-locales.py
+          python3 -m unittest discover -s tests -v
+          python3 scripts/agent_content.py --check
+      - name: Inspect failures
+        if: failure()
+        run: docker compose logs --tail=80
+      - name: Clean up
+        if: always()
+        run: docker compose down -v

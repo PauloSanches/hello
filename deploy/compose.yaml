@@ -1,0 +1,99 @@
+# Import this file as ONE project in Hostinger Docker Manager.
+# Hostinger's existing Traefik owns host ports 80/443 and the ACME account.
+services:
+  sync:
+    image: registry.k8s.io/git-sync/git-sync:v4.7.1
+    restart: unless-stopped
+    environment:
+      GITSYNC_REPO: https://github.com/PauloSanches/hello.git
+      GITSYNC_REF: ${SITE_REF:-main}
+      GITSYNC_ROOT: /git
+      GITSYNC_LINK: current
+      GITSYNC_PERIOD: 60s
+      GITSYNC_STALE_WORKTREE_TIMEOUT: 5m
+      GITSYNC_MAX_FAILURES: "-1"
+      GITSYNC_SUBMODULES: "off"
+    volumes:
+      - source:/git
+    labels:
+      traefik.enable: "false"
+    read_only: true
+    tmpfs:
+      - /tmp:mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+
+  site:
+    image: nginxinc/nginx-unprivileged:stable-alpine
+    restart: unless-stopped
+    depends_on: [sync]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:mode=1777
+    volumes:
+      - type: volume
+        source: source
+        target: /git
+        read_only: true
+        volume:
+          nocopy: true
+    configs:
+      - source: site_config
+        target: /etc/nginx/conf.d/default.conf
+    networks: [traefik-proxy]
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: traefik-proxy
+      traefik.http.routers.paulo-hello.rule: "Host(`paulosanches.io`)"
+      traefik.http.routers.paulo-hello.entrypoints: websecure
+      traefik.http.routers.paulo-hello.tls.certresolver: letsencrypt
+      traefik.http.routers.paulo-hello.service: paulo-hello
+      traefik.http.services.paulo-hello.loadbalancer.server.port: "8080"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/index.html"]
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 90s
+
+volumes:
+  source:
+
+networks:
+  traefik-proxy:
+    external: true
+
+configs:
+  site_config:
+    content: |
+      server {
+          listen 8080;
+          server_name paulosanches.io;
+          root /git/current;
+          index index.html;
+          absolute_redirect off;
+          server_tokens off;
+          disable_symlinks on from=/git/current;
+          add_header X-Content-Type-Options nosniff always;
+          add_header Referrer-Policy strict-origin-when-cross-origin always;
+          add_header Cache-Control "no-cache";
+
+          # Only rewrite this project's origin. Other GitHub Pages projects
+          # (e.g. Magnolia) and the original files remain untouched.
+          sub_filter 'https://paulosanches.github.io/hello/' 'https://paulosanches.io/';
+          sub_filter_once off;
+          sub_filter_types text/plain text/markdown application/xml text/xml;
+
+          # A public worktree is still not a web root. Allow only site paths.
+          location ~ (^|/)\. { return 404; }
+          location /assets/ { }
+          location = /sitemap.xml { }
+          location = /llms.txt { }
+          location ~ ^/(?:pt/|it/|es/)?(?:portfolio\.md|(?:field-notes|portfolio|setup)/[a-z0-9-]+/(?:story|case|setup)\.md)$ {
+              default_type text/markdown;
+          }
+          location ~ ^/(?:(?:pt|it|es)(?:/|$))?(?:(?:field-notes|portfolio|setup)/[a-z0-9-]+(?:/|$))?(?:agent(?:/|$))?(?:index\.html)?$ { }
+          location / { return 404; }
+      }
