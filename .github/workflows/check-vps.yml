@@ -60,34 +60,10 @@ jobs:
           python3 scripts/build-locales.py
           python3 -m unittest discover -s tests -v
           python3 scripts/agent_content.py --check
-      - name: Report public HTTPS readiness separately from the container test
-        if: github.event_name != 'pull_request'
+      - name: Verify the deployed portfolio and redirects over public HTTPS
+        if: github.event_name == 'push' && github.ref == 'refs/heads/codex/hostinger-vps'
         run: |
-          python3 - <<'PY'
-          import socket
-          import ssl
-          import http.client
-          host = "paulosanches.io"
-          try:
-              results = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
-              families = {r[0] for r in results}
-              print("Public DNS records observed", "A" if socket.AF_INET in families else "", "AAAA" if socket.AF_INET6 in families else "")
-              conn = http.client.HTTPSConnection(host, timeout=10)
-              conn.request("GET", "/")
-              response = conn.getresponse()
-              marker = b'<link rel="canonical" href="https://paulosanches.io/">'
-              ready = response.status == 200 and marker in response.read(200000)
-              status = "Portfolio available on HTTPS" if ready else f"Portfolio not detected (HTTP {response.status})"
-          except socket.gaierror:
-              status = "No DNS address resolved"
-          except ssl.SSLError:
-              status = "TLS verification incomplete"
-          except TimeoutError:
-              status = "HTTPS connection timed out"
-          except (OSError, http.client.HTTPException):
-              status = "HTTPS server unavailable"
-          print(f"::notice title=Public portfolio (independent of CI)::{status}")
-          PY
+          python3 deploy/check.py https://paulosanches.io "$RUNNER_TEMP/expected-main"
       - name: Inspect failures
         if: failure()
         run: docker compose logs --tail=80

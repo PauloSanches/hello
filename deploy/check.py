@@ -1,8 +1,8 @@
 """Check the staged VPS at a local address, or the real HTTPS site."""
 import sys
 from pathlib import Path
-from urllib.error import HTTPError
-from urllib.request import urlopen
+from http.client import HTTPConnection, HTTPSConnection
+from urllib.parse import quote, urlsplit
 
 ROOT = Path(sys.argv[2]).resolve() if len(sys.argv) > 2 else Path(__file__).resolve().parents[1]
 ORIGIN = "https://paulosanches.io"
@@ -10,14 +10,32 @@ PAGES = b"https://paulosanches.github.io/hello/"
 HOST = (sys.argv[1] if len(sys.argv) > 1 else ORIGIN).rstrip("/")
 
 
+def check_redirect(client):
+    path = "/pt/?test=1"
+    client.request("GET", path)
+    with client.getresponse() as response:
+        if response.status not in (301, 308) or response.getheader("Location") != ORIGIN + path:
+            raise SystemExit(f"Unexpected redirect from {client.host} ({response.status})")
+        print(f"OK: {client.host} {response.status} to {ORIGIN}{path}")
+    client.close()
+
+
+if HOST == ORIGIN:
+    check_redirect(HTTPConnection("paulosanches.io", timeout=15))
+    check_redirect(HTTPSConnection("www.paulosanches.io", timeout=15))
+
+# Reuse one connection while comparing the full site. Do not follow redirects
+# to other hosts. HTTPSConnection verifies the public certificate by default.
+target = urlsplit(HOST)
+client = HTTPSConnection if target.scheme == "https" else HTTPConnection
+connection = client(target.netloc, timeout=20)
+
+
 def read(path, status=200):
-    try:
-        response = urlopen(HOST + path, timeout=15)
-    except HTTPError as error:
-        response = error
-    with response:
-        if response.status != status or not response.url.startswith(HOST + "/"):
-            raise SystemExit(f"{path}: unexpected {response.status} at {response.url}")
+    connection.request("GET", quote(path))
+    with connection.getresponse() as response:
+        if response.status != status:
+            raise SystemExit(f"{path}: expected {status}, got {response.status}")
         return response.read()
 
 
@@ -39,4 +57,5 @@ for path in ("/.git/config", "/.github/workflows/sync-agent-content.yml",
              "/deploy/compose.yaml", "/scripts/agent_content.py", "/README.md",
              "/tests/test_setup.py", "/locales/translations.json", "/missing/"):
     read(path, 404)
-print(f"OK: {len(public)} public files and 8 excluded paths")
+connection.close()
+print(f"OK: {len(public)} public files and 8 excluded paths at {HOST}")

@@ -41,10 +41,11 @@ changes on the deployment branch alone will not appear on the site.
 
 The **Check VPS portfolio** workflow runs on pushes to the deployment
 branch. It verifies the containers at a pinned revision, then switches
-to `main` and compares the response to a separate checkout. The separate
-HTTPS notice describes the current public endpoint. A green build alone
-does not confirm a live deployment. The existing content and Pages
-workflows on `main` are unchanged.
+to `main` and compares the responses to a separate checkout. The final
+verification checks both redirects, the public TLS certificates and all
+published files against that same checkout. If a `main` update is rolling
+out during the check, rerun it after the next sync. The existing content
+and Pages workflows on `main` are unchanged.
 
 The VPS fetches `main` approximately once a minute. It switches the worktree
 atomically after a successful sync, including direct pushes to `main`. CI
