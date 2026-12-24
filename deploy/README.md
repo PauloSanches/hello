@@ -7,23 +7,22 @@ The containers need no GitHub token, Hostinger API key, SSH key or OpenAI API ke
 
 ## First deployment
 
-1. In Hostinger, check the existing Docker and Traefik installation. It must
-   have a running Traefik instance on the external network `traefik-proxy`,
-   entry points `web` and `websecure`, and the `letsencrypt` resolver. Avoid
-   reinstalling the VPS or starting a second proxy.
-2. In the authoritative DNS zone for `paulosanches.io`, point the apex
-   (`A`, name `@`) to the VPS IPv4 address. Check any existing apex AAAA
-   record also reaches this server. Keep mail, verification and unrelated
-   records intact. This configuration serves the apex only.
+1. Check that the VPS has Docker Compose and that ports 80 and 443 are
+   available. This project runs its own Caddy proxy. It needs no Docker
+   socket or external proxy network. Do not reinstall the VPS or start
+   another web server on the same ports.
+2. Point both apex records (`A` and `AAAA`, name `@`) at the VPS IPv4 and
+   IPv6 addresses. The `www` CNAME targets the apex. Leave mail and other
+   DNS entries untouched.
 3. In **VPS → Docker Manager → Compose → Compose from URL**, name the
-   project `paulo-hello` and import the tested configuration below. The URL
-   pins only the Docker Compose settings. The content still tracks `main`.
-
-   `https://raw.githubusercontent.com/PauloSanches/hello/b2183f7a9030640a4795413a6374d5dc91b9e1a7/deploy/compose.yaml`
-
-4. Deploy once. Look for a healthy `site` and a running `sync` container.
-   Wait for DNS and the certificate, then open <https://paulosanches.io/>.
-   Check the Portuguese site at <https://paulosanches.io/pt/> too.
+   project `paulo-hello` and paste the raw URL of this branch's
+   [Compose file](./compose.yaml). Use a tested commit SHA for repeatable
+   imports. The content tracks `main` independently of the Compose version.
+4. Deploy once. Look for a healthy `site` and running `sync` and `edge`
+   containers. Caddy issues and renews the HTTPS certificates. Keep its
+   `certificates` volume across deployments. Test <https://paulosanches.io/>
+   and <https://paulosanches.io/pt/>. HTTP should redirect to HTTPS and
+   `www` should redirect to the apex, preserving the path and query.
 
 ## Updates with Codex
 

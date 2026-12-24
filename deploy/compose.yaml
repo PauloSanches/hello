@@ -1,5 +1,5 @@
 # Import this file as ONE project in Hostinger Docker Manager.
-# Hostinger's existing Traefik owns host ports 80/443 and the ACME account.
+# For a standalone VPS with ports 80 and 443 available. Keep the TLS volume.
 services:
   sync:
     image: registry.k8s.io/git-sync/git-sync:v4.7.1
@@ -15,8 +15,6 @@ services:
       GITSYNC_SUBMODULES: "off"
     volumes:
       - source:/git
-    labels:
-      traefik.enable: "false"
     read_only: true
     tmpfs:
       - /tmp:mode=1777
@@ -78,31 +76,57 @@ services:
         }
         NGINX
         exec nginx -g 'daemon off;'
-    networks: [traefik-proxy]
-    labels:
-      traefik.enable: "true"
-      traefik.docker.network: traefik-proxy
-      traefik.http.routers.paulo-hello-http.rule: "Host(`paulosanches.io`)"
-      traefik.http.routers.paulo-hello-http.entrypoints: web
-      traefik.http.routers.paulo-hello-http.service: paulo-hello
-      traefik.http.routers.paulo-hello-http.middlewares: paulo-hello-https
-      traefik.http.middlewares.paulo-hello-https.redirectscheme.scheme: https
-      traefik.http.middlewares.paulo-hello-https.redirectscheme.permanent: "true"
-      traefik.http.routers.paulo-hello.rule: "Host(`paulosanches.io`)"
-      traefik.http.routers.paulo-hello.entrypoints: websecure
-      traefik.http.routers.paulo-hello.tls.certresolver: letsencrypt
-      traefik.http.routers.paulo-hello.service: paulo-hello
-      traefik.http.services.paulo-hello.loadbalancer.server.port: "8080"
+    networks: [web]
     healthcheck:
       test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:8080/index.html"]
-      interval: 20s
+      interval: 10s
       timeout: 5s
       retries: 3
       start_period: 90s
 
+  edge:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      site:
+        condition: service_healthy
+    networks: [web]
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: [no-new-privileges:true]
+    tmpfs:
+      - /tmp:mode=1777
+    volumes:
+      - certificates:/data
+      - settings:/config
+    command:
+      - /bin/sh
+      - -ec
+      - |
+        cat > /tmp/Caddyfile <<'CADDY'
+        {
+            admin off
+            skip_install_trust
+        }
+        paulosanches.io {
+            encode zstd gzip
+            reverse_proxy site:8080
+        }
+        www.paulosanches.io {
+            redir https://paulosanches.io{uri} permanent
+        }
+        CADDY
+        exec caddy run --config /tmp/Caddyfile --adapter caddyfile
+
 volumes:
   source:
+  certificates:
+  settings:
 
 networks:
-  traefik-proxy:
-    external: true
+  web:

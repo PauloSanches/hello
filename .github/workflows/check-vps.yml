@@ -23,11 +23,21 @@ jobs:
           persist-credentials: false
       - name: Test Docker Compose on the runner only
         run: |
-          docker network create traefik-proxy
+          # Never request real certificates in a test environment.
+          sed -i '/^            admin off$/a\            local_certs' "$COMPOSE_FILE"
+          grep -q '^            local_certs$' "$COMPOSE_FILE"
           docker compose config --quiet
           docker compose up -d --wait --wait-timeout 180
-          ip=$(docker inspect --format '{{(index .NetworkSettings.Networks "traefik-proxy").IPAddress}}' "$(docker compose ps -q site)")
+          ip=$(docker inspect --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' "$(docker compose ps -q site)")
           python3 deploy/check.py "http://$ip:8080"
+      - name: Verify Caddy TLS, redirects and Portuguese content locally
+        run: |
+          cert="$RUNNER_TEMP/site-test-root.crt"
+          docker compose cp edge:/data/caddy/pki/authorities/local/root.crt "$cert"
+          test "$(curl -fsS --resolve paulosanches.io:80:127.0.0.1 -o /dev/null -w '%{redirect_url}' http://paulosanches.io/pt/)" = 'https://paulosanches.io/pt/'
+          test "$(curl -fsS --cacert "$cert" --resolve www.paulosanches.io:443:127.0.0.1 -o /dev/null -w '%{redirect_url}' 'https://www.paulosanches.io/pt/?test=1')" = 'https://paulosanches.io/pt/?test=1'
+          curl -fsS --cacert "$cert" --resolve paulosanches.io:443:127.0.0.1 https://paulosanches.io/pt/ -o "$RUNNER_TEMP/site-pt.html"
+          grep -F 'rel="canonical" href="https://paulosanches.io/pt/"' "$RUNNER_TEMP/site-pt.html"
       - name: Switch from a pinned test revision to the live main branch
         if: github.event_name == 'push' && github.ref == 'refs/heads/codex/hostinger-vps'
         run: |
@@ -43,7 +53,7 @@ jobs:
           done
           test "$(basename "$current")" = "$expected"
           echo "Serving main at $expected"
-          ip=$(docker inspect --format '{{(index .NetworkSettings.Networks "traefik-proxy").IPAddress}}' "$(docker compose ps -q site)")
+          ip=$(docker inspect --format '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' "$(docker compose ps -q site)")
           python3 deploy/check.py "http://$ip:8080" "$RUNNER_TEMP/expected-main"
       - name: Check generated translations and Agent views
         run: |
